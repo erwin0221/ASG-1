@@ -1,6 +1,6 @@
  mulai 
- input panjang 
-input ebar
+ input panjang (P)
+input lebar (LB)
  L adalah kalikan P dengan LB
  output hasil luas
  selesai 
@@ -29,3 +29,4 @@ int main () {
 	 return 0;
 	 
  }
+
